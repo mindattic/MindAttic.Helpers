@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "kind": "library",
+  "tagline": "Small, exact .NET helpers with zero dependencies.",
+  "summary": "MindAttic.Helpers is a dependency-free .NET 10 library of pure, deterministic helpers: stable SVG avatars from any string, memory-safe pi digits, an ASCII diagram aligner, and Braille-resolution text charts and wireframes.",
+  "pitchTitle": "The utilities you keep rewriting, done once and tested",
+  "pitch": [
+    "Need a distinctive picture for every user without storing a single image? `AbstractArtGenerator.DataUri(\"persona-0042\")` returns a 300 by 300 SVG as a data URI, ready for an `<img>` tag. The output depends only on the seed, so the same id gives the same picture on the server, in the browser and in a build step, on every machine.",
+    "The rest of the library follows the same rules: every helper is static, pure and deterministic, uses the .NET base class library only, and is locked down by NUnit tests. Faithful ports stay bit-for-bit identical to the code they came from.",
+    "Alongside the art generator you get a pi digit streamer that halts cleanly before it exhausts memory, an aligner that straightens the right-hand border of any ASCII diagram, and a family of text renderers, bar charts, OHLC candle charts and app wireframes, built on one Braille dot canvas with eight times the resolution of plain characters."
+  ],
+  "audience": [
+    { "title": "Web and app developers", "text": "Give every user, project or persona a unique avatar with no files, fonts or network calls to ship." },
+    { "title": "CLI and dashboard authors", "text": "Draw bar charts, candle charts and wireframes in a terminal with lines that never drift." },
+    { "title": "Docs writers", "text": "Keep ASCII diagrams in READMEs and comments aligned with one call or one shell command." },
+    { "title": "Dependency-averse teams", "text": "Add capabilities without adding a single package to your graph." }
+  ],
+  "features": [
+    { "title": "AbstractArtGenerator", "text": "Any string becomes a self-contained SVG: a gradient ground, five to eight translucent shapes and an accent letter, drawn from 16 curated palettes. Raw markup or a base64 data URI." },
+    { "title": "Same seed, same picture, forever", "text": "A bit-for-bit port of the generative art on mindattic.com, using the same FNV-1a hash and Numerical Recipes LCG stream as the original JavaScript." },
+    { "title": "PiHelper", "text": "Streams pi with Gibbons' unbounded spigot over `BigInteger`, so every digit produced is correct, and stops early when free RAM drops below a threshold you choose (33% by default)." },
+    { "title": "AsciiAligner", "text": "Pads each line of a box or table diagram to its block's widest line, extending rule runs instead of leaving gaps. Handles plain ASCII and box-drawing characters, block by block." },
+    { "title": "The ascii-align tool", "text": "A `dotnet tool` wrapper so any shell can `--check` a diagram file (exit 1 if misaligned) or `--write` the fix in place." },
+    { "title": "AsciiCandleChart", "text": "OHLC charts across labeled sessions with a nice-step price axis, named reference lines, a last-price marker and a volume pane. Braille mode packs 2 time slots by 4 price levels into every character." },
+    { "title": "BrailleCanvas", "text": "A dot-addressable canvas with `SetDot`, Bresenham `DrawLine` and `DrawRect`, rendered through Unicode Braille patterns while every line stays single-width." },
+    { "title": "AsciiMockup and AsciiChart", "text": "Labeled app wireframes at Braille-dot resolution, and horizontal bar charts with scaling, markers and invariant-culture value formatting." },
+    { "title": "Built to be trusted", "text": "Static, pure and culture-invariant; nullable enabled, warnings as errors, an XML doc comment on every public member, and NUnit fixtures for every helper." }
+  ],
+  "stepsTitle": "How the avatar generator works",
+  "steps": [
+    { "title": "Hash the seed", "text": "The seed string is hashed with 32-bit FNV-1a." },
+    { "title": "Seed a stream", "text": "That hash drives a Numerical Recipes LCG, a reproducible stream of numbers." },
+    { "title": "Pick the design", "text": "The stream chooses the palette, gradient angle and each shape's kind, position, size, colour, opacity and rotation." },
+    { "title": "Emit SVG", "text": "Out comes a 300 by 300 SVG with no I/O and no fonts, identical anywhere it runs." }
+  ],
+  "quickstart": {
+    "title": "Try it in a few lines",
+    "text": "Needs the .NET 10 SDK. Reference the project from your app until the package is published.",
+    "lang": "csharp",
+    "code": "using MindAttic.Helpers;\nusing MindAttic.Helpers.Ascii;\n\nstring avatar = AbstractArtGenerator.DataUri(\"persona-0042\");\nvar pi = PiHelper.Calculate(1000);\nstring fixedDiagram = AsciiAligner.Align(\"+-- Stats --+\\n| a much longer row |\");"
+  },
+  "stack": ["C#", ".NET 10", "BCL only", "NUnit"],
+  "ecosystem": {
+    "text": "MindAttic.Helpers is the family's grab bag of small, exact utilities. Its avatar art is ported from the generative art on mindattic.com, and `AsciiAligner` replaced an aligner script that once lived in MindAttic.Orchestrator, so every repo can now share one canonical version.",
+    "related": [
+      { "name": "MindAttic.Web", "text": "Home of the mindattic.com art the generator reproduces" },
+      { "name": "MindAttic.Orchestrator", "text": "Where the ASCII aligner began" }
+    ]
+  },
+  "status": {
+    "stage": "Code complete",
+    "headline": "Written, tested and documented; packaging is next",
+    "text": "Every helper on this page is finished and covered by tests. The last step to 1.0 is packing the library and the `ascii-align` tool to the MindAttic NuGet feed so apps can take them as packages; after that the library is frozen until a consumer asks for something new.",
+    "milestone": "MindAttic.Helpers 1.0 published as a package, with the ascii-align tool."
+  },
+  "callToAction": "Grab the helpers you need",
+  "license": "MIT"
+}
