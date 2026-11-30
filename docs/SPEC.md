@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+In `docs/ECOSYSTEM.md` MindAttic.Helpers sits in the platform layer as the home of small, deterministic, dependency-free helpers any repo may use instead of writing its own.
+
 MindAttic.Helpers is a small, zero-dependency .NET 10 library of pure, deterministic helpers: a seeded abstract-art
 SVG generator, a streaming pi generator, an ASCII diagram aligner (also shipped as the `ascii-align` dotnet tool),
 and ASCII/Braille renderers for bar charts, candle charts and app mockups. The code is finished; the finished
@@ -47,7 +49,7 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - **S1.2.4 BrailleCanvas and AsciiMockup** — M.HELP-T20 — built. As an author, I draw Braille-resolution wireframes.
   Evidence for F1.2: c87e901, cf43842.
 
-### E2. 1.0 package publication — M.HELP-T29 — MS-53
+### E2. Helpers on the local feed — M.HELP-T29 — MS-53
 #### F2.1 Library package — M.HELP-T30 — MS-53
 - **M.HELP-T31** — MS-53. As a consuming app, MindAttic.Helpers 1.0.0 with XML docs is on `C:\LocalNuGet`.
   Acceptance: given the feed, when an app references 1.0.0, then it builds with IntelliSense docs.
@@ -59,6 +61,7 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - .NET 10, BCL only; deterministic output for the same input on every machine.
 
 ## 6. Interfaces and dependencies
+Platform concerns it uses (`docs/ECOSYSTEM.md`): none; it depends on no other MindAttic repo.
 - No workspace project references the package yet; after MS-53 any app can take it from the local feed.
 
 ## 7. Release sequence
@@ -68,3 +71,4 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from the BIBLE, charter, overview, code and ticket history; 1.0 is the finished library | MAT-T397 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed, 0 buckets, 0 requires added, 0 platform re-points | MAT-T465 |

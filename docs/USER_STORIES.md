@@ -126,7 +126,7 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T26 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | M.HELP-T27 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | M.HELP-T28 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt with no concrete defect |
-| M.HELP-T29 | 2026-11-27 | feature | open | Make the library and its ascii-align tool consumable from the local feed (portfolio reset, M.EXPT-T48) | — |
+| M.HELP-T29 | 2026-11-27 | feature | open | The helpers library and its ascii-align tool are consumable from the local feed | — |
 | M.HELP-T30 | 2026-11-27 | feature | open | MindAttic.Helpers 1.0.0 on C:\LocalNuGet | — |
 | M.HELP-T31 | 2026-11-27 | chore | open | Pack MindAttic.Helpers 1.0.0 (library, with XML docs) to C:\LocalNuGet; it is not on the feed today | — |
 | M.HELP-T32 | 2026-11-27 | feature | open | The ascii-align dotnet tool installs from the local feed | — |
