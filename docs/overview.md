@@ -28,6 +28,10 @@ ascii-align --check diagram.txt   # exit 1 if misaligned
 ascii-align --write diagram.txt   # fix it in place
 ```
 
+## Scope
+
+The complete product, built and planned, is specified in [docs/SPEC.md](SPEC.md); the current finish line is [docs/RELEASE.md](RELEASE.md). MindAttic.Helpers 1.0 on the local feed (MS-53) is the finished library; new helpers are added only for a named consumer.
+
 ## Why
 
 - Give every user, project or persona a distinctive picture without storing a single image file.

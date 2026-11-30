@@ -31,6 +31,7 @@ tool), AsciiChart, AsciiCandleChart, BrailleCanvas and AsciiMockup.
 One epic only: the code is finished; publication is the whole remaining gap.
 
 ## 5. Out of scope (not before this milestone)
+Permanent exclusions are listed in `docs/SPEC.md` §2.2 (Never in the product); the whole product, built and planned, is in `docs/SPEC.md`.
 - New helpers without a named consumer.
 - Generic cleanups, bughunts and repo-sweep test runs.
 
@@ -42,3 +43,4 @@ One epic only: the code is finished; publication is the whole remaining gap.
 - 2026-11-27 — charter drafted from README, BIBLE, git log and tickets; Legion vote: **Approve**, 5 of 9 voters
   answered, plurality quorum reached, consensus 1.0, no dissent.
 - Triage: 5 open → done 2 (T19, T7), duplicate 0, wont-do 3 (T5, T6, T28), kept 0, new tasks 2 (T31, T33).
+- 2026-11-30 — MAT-T360 consolidation: 5 open → done 0, superseded 0, wont-do 0, kept 5; spec: built 6, active 2, next milestones 0 stories. MS-53 is the finished product.

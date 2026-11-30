@@ -130,4 +130,12 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T30 | 2026-11-27 | feature | open | MindAttic.Helpers 1.0.0 on C:\LocalNuGet | — |
 | M.HELP-T31 | 2026-11-27 | chore | open | Pack MindAttic.Helpers 1.0.0 (library, with XML docs) to C:\LocalNuGet; it is not on the feed today | — |
 | M.HELP-T32 | 2026-11-27 | feature | open | The ascii-align dotnet tool installs from the local feed | — |
-| M.HELP-T33 | 2026-11-27 | chore | open | Pack MindAttic.Helpers.Ascii.Tool to C:\LocalNuGet and document in README.md how to install it with dotnet tool install --global --add-source C:\LocalNuGet | — |
+| M.HELP-T33 | 2026-11-27 | chore | open | Pack MindAttic.Helpers.Ascii.Tool to C:\LocalNuGet and document in docs/overview.md how to install it with dotnet tool install --global --add-source C:\LocalNuGet | — |
+| M.HELP-T34 | 2026-11-27 | feature | wont-do | MS-53 check #2 (exists) fails: MindAttic.Helpers.1.0.0.nupkg in C:\LocalNuGet | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| M.HELP-T35 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 51e8162 |
+| M.HELP-T36 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| M.HELP-T37 | 2026-11-30 | feature | closed | Built: Helper library | built: see docs/SPEC.md |
+| M.HELP-T38 | 2026-11-30 | feature | closed | Deterministic generators | built |
+| M.HELP-T39 | 2026-11-30 | feature | closed | As a web app, AbstractArtGenerator.DataUri(seed) returns the same SVG art as mindattic.com for the same seed | built: MindAttic.Helpers/AbstractArtGenerator.cs |
+| M.HELP-T40 | 2026-11-30 | feature | closed | As a caller, PiHelper.Calculate(n) returns pi to n places with a best-effort memory guard | built: MindAttic.Helpers/PiHelper.cs |
+| M.HELP-T41 | 2026-11-30 | feature | closed | Text alignment, charts and mockups | built |
