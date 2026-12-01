@@ -7,6 +7,7 @@
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>ascii-align</ToolCommandName>
     <PackageId>MindAttic.Helpers.Ascii.Tool</PackageId>
+    <Version>1.0.0</Version>
     <Title>ascii-align</Title>
     <Description>Shell-invokable wrapper around MindAttic.Helpers.Ascii.AsciiAligner: pads ASCII box/table diagrams to perfect right-edge alignment.</Description>
     <PackageTags>mindattic;helpers;ascii;cli;dotnet-tool</PackageTags>

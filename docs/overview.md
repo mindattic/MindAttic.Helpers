@@ -116,7 +116,22 @@ Either way the namespace is the same:
 using MindAttic.Helpers;
 ```
 
-The `ascii-align` CLI isn't published as a global tool yet either; run it from the repo with:
+`ascii-align` is published as a `dotnet tool` on the local NuGet feed (`C:\LocalNuGet`). Install it globally with:
+
+```powershell
+dotnet tool install --global --add-source C:\LocalNuGet MindAttic.Helpers.Ascii.Tool
+```
+
+Then run it from any shell:
+
+```powershell
+ascii-align --check path\to\diagram.txt   # exit 1 if misaligned
+ascii-align --write path\to\diagram.txt   # fix it in place
+ascii-align path\to\diagram.txt           # aligned result to stdout
+ascii-align < diagram.txt                 # or read from stdin
+```
+
+Without a project reference, run it straight from the repo instead:
 
 ```powershell
 dotnet run --project MindAttic.Helpers.Ascii.Tool -- --check path\to\diagram.txt
@@ -369,8 +384,8 @@ MindAttic.Helpers/
 
 ## Limitations
 
-- The package is configured but not yet published to NuGet; reference the project directly for now.
-- `ascii-align` isn't published as a global `dotnet tool` yet either; run it with `dotnet run --project MindAttic.Helpers.Ascii.Tool` in the meantime.
+- The library package is configured but not yet published to NuGet; reference the project directly for now.
+- `ascii-align` is published as a `dotnet tool` to the local feed (`C:\LocalNuGet`), not yet to NuGet.org.
 - No other MindAttic repo references this library yet.
 - The pi memory guard is a best-effort snapshot and can be disabled; it is not a hard allocation limit.
 - `AsciiAligner` works line-by-line per block; it doesn't parse box structure, so it can't detect or fix misaligned *interior* columns within a multi-column row, only each line's overall width.
