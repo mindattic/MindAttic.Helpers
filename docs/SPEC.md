@@ -57,14 +57,14 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
   `.claude/hooks/inject-digest.ps1` injects as authoritative `SessionStart` context. Evidence: `tools/codex.ps1`,
   `.claude/hooks/inject-digest.ps1`.
 
-### E2. Helpers on the local feed — M.HELP-T29 — MS-53
-#### F2.1 Library package — M.HELP-T30 — MS-53
-- **M.HELP-T31** — MS-53. As a consuming app, MindAttic.Helpers 1.0.0 with XML docs is on `C:\LocalNuGet`.
+### E2. Helpers on the local feed — M.HELP-T29 — built
+#### F2.1 Library package — M.HELP-T30 — built
+- **M.HELP-T31** — built. As a consuming app, MindAttic.Helpers 1.0.0 with XML docs is on `C:\LocalNuGet`.
   Acceptance: given the feed, when an app references 1.0.0, then it builds with IntelliSense docs.
-#### F2.2 ascii-align tool — M.HELP-T32 — MS-53
-- **M.HELP-T33** — MS-53. As an author, `dotnet tool install --global --add-source C:\LocalNuGet` installs
+#### F2.2 ascii-align tool — M.HELP-T32 — built
+- **M.HELP-T33** — built. As an author, `dotnet tool install --global --add-source C:\LocalNuGet` installs
   `ascii-align`, and `docs/overview.md` says how.
-#### Membrane: Local feed consumption — M.HELP-T42 — MS-53
+#### Membrane: Local feed consumption — M.HELP-T42 — built
 - As a consumer, both MindAttic.Helpers 1.0.0 and ascii-align land on `C:\LocalNuGet` and restore/install from that
   feed only, proving E2 end to end. Requires M.HELP-T30, M.HELP-T32.
 
@@ -84,3 +84,4 @@ Platform concerns it uses (`docs/ECOSYSTEM.md`): none; it depends on no other Mi
 | 2026-11-30 | Specification written from the BIBLE, charter, overview, code and ticket history; 1.0 is the finished library | MAT-T397 |
 | 2026-11-30 | MAT-T462 single-source pass: 1 renamed, 0 buckets, 0 requires added, 0 platform re-points | MAT-T465 |
 | 2026-12-01 | Build-up comb (repo 12 of BUILD_ORDER.md): F1.3 Repo tooling filed as built (M.HELP-T43 to T45; `PiHelper.cs`/`AbstractArtGenerator.cs` and their tests assigned to their already-seated stories M.HELP-T39/T40); E2's membrane M.HELP-T42 taken from `tickets gaps` | MAT-T484 |
+| 2026-12-01 | Membrane M.HELP-T42 built: library and ascii-align tool proven consumable from `C:\LocalNuGet` in one joined flow; E2 (M.HELP-T29/T30/T31/T32/T33/T42) filed as built | M.HELP-T42 |

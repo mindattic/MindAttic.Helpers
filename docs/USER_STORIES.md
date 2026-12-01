@@ -126,7 +126,7 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T26 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | M.HELP-T27 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | M.HELP-T28 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt with no concrete defect |
-| M.HELP-T29 | 2026-11-27 | feature | open | The helpers library and its ascii-align tool are consumable from the local feed | — |
+| M.HELP-T29 | 2026-11-27 | feature | closed | The helpers library and its ascii-align tool are consumable from the local feed | children done |
 | M.HELP-T30 | 2026-11-27 | feature | closed | MindAttic.Helpers 1.0.0 on C:\LocalNuGet | children done |
 | M.HELP-T31 | 2026-11-27 | chore | closed | Pack MindAttic.Helpers 1.0.0 (library, with XML docs) to C:\LocalNuGet; it is not on the feed today | packed: MindAttic.Helpers.1.0.0.nupkg (C:\LocalNuGet), verified XML docs present (lib/net10.0/MindAttic.Helpers.xml inside nupkg) + scratch console-app restore/build succeeded |
 | M.HELP-T32 | 2026-11-27 | feature | closed | The ascii-align dotnet tool installs from the local feed | children done |
@@ -139,7 +139,7 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T39 | 2026-11-30 | feature | closed | As a web app, AbstractArtGenerator.DataUri(seed) returns the same SVG art as mindattic.com for the same seed | built: MindAttic.Helpers/AbstractArtGenerator.cs |
 | M.HELP-T40 | 2026-11-30 | feature | closed | As a caller, PiHelper.Calculate(n) returns pi to n places with a best-effort memory guard | built: MindAttic.Helpers/PiHelper.cs |
 | M.HELP-T41 | 2026-11-30 | feature | closed | Text alignment, charts and mockups | built |
-| M.HELP-T42 | 2026-11-30 | feature | open | End-to-end: both MindAttic.Helpers 1.0.0 and ascii-align land on C:\LocalNuGet and a consumer restores/installs them from that feed only. | — |
+| M.HELP-T42 | 2026-11-30 | feature | closed | Membrane proven: MindAttic.Helpers 1.0.0 (library+XML docs) and ascii-align (global tool) both install from C:\LocalNuGet alone, via one joined consumer flow | membrane: library+tool both restored/installed from C:\LocalNuGet only, run recorded in close note |
 | M.HELP-T43 | 2026-12-01 | feature | closed | Build settings, run menu and the Codex docs pipeline that keep the repo buildable and documented | built: Directory.Build.props, run.ps1, tools/codex.ps1, .claude/hooks/inject-digest.ps1 |
 | M.HELP-T44 | 2026-12-01 | feature | closed | As a developer, Directory.Build.props sets shared build settings (nullable, warnings-as-errors, package metadata) and run.ps1/run.bat give the repo the standard Redeploy/Run Debug/Run Release menu | built: Directory.Build.props, run.ps1 |
 | M.HELP-T45 | 2026-12-01 | feature | closed | As an agent, tools/codex.ps1 doctor validates the Codex canon and tools/codex.ps1 digest regenerates docs/BIBLE.digest.md, which .claude/hooks/inject-digest.ps1 injects as authoritative SessionStart context | built: tools/codex.ps1, .claude/hooks/inject-digest.ps1 |
