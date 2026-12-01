@@ -139,3 +139,7 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T39 | 2026-11-30 | feature | closed | As a web app, AbstractArtGenerator.DataUri(seed) returns the same SVG art as mindattic.com for the same seed | built: MindAttic.Helpers/AbstractArtGenerator.cs |
 | M.HELP-T40 | 2026-11-30 | feature | closed | As a caller, PiHelper.Calculate(n) returns pi to n places with a best-effort memory guard | built: MindAttic.Helpers/PiHelper.cs |
 | M.HELP-T41 | 2026-11-30 | feature | closed | Text alignment, charts and mockups | built |
+| M.HELP-T42 | 2026-11-30 | feature | open | End-to-end: both MindAttic.Helpers 1.0.0 and ascii-align land on C:\LocalNuGet and a consumer restores/installs them from that feed only. | — |
+| M.HELP-T43 | 2026-12-01 | feature | closed | Build settings, run menu and the Codex docs pipeline that keep the repo buildable and documented | built: Directory.Build.props, run.ps1, tools/codex.ps1, .claude/hooks/inject-digest.ps1 |
+| M.HELP-T44 | 2026-12-01 | feature | closed | As a developer, Directory.Build.props sets shared build settings (nullable, warnings-as-errors, package metadata) and run.ps1/run.bat give the repo the standard Redeploy/Run Debug/Run Release menu | built: Directory.Build.props, run.ps1 |
+| M.HELP-T45 | 2026-12-01 | feature | closed | As an agent, tools/codex.ps1 doctor validates the Codex canon and tools/codex.ps1 digest regenerates docs/BIBLE.digest.md, which .claude/hooks/inject-digest.ps1 injects as authoritative SessionStart context | built: tools/codex.ps1, .claude/hooks/inject-digest.ps1 |

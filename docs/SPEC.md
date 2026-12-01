@@ -48,6 +48,14 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - **S1.2.3 AsciiCandleChart** — M.HELP-T18 — built. As an app, I render OHLC candles over labelled sessions.
 - **S1.2.4 BrailleCanvas and AsciiMockup** — M.HELP-T20 — built. As an author, I draw Braille-resolution wireframes.
   Evidence for F1.2: c87e901, cf43842.
+#### F1.3 Repo tooling — M.HELP-T43 — built
+- **S1.3.1 Build settings and run menu** — M.HELP-T44 — built. As a developer, `Directory.Build.props` sets shared
+  build settings (nullable, warnings-as-errors, package metadata) and `run.ps1`/`run.bat` give the repo the standard
+  Redeploy/Run Debug/Run Release menu. Evidence: `Directory.Build.props`, `run.ps1`.
+- **S1.3.2 Codex documentation pipeline** — M.HELP-T45 — built. As an agent, `tools/codex.ps1 doctor` validates the
+  Codex canon and `tools/codex.ps1 digest` regenerates `docs/BIBLE.digest.md`, which
+  `.claude/hooks/inject-digest.ps1` injects as authoritative `SessionStart` context. Evidence: `tools/codex.ps1`,
+  `.claude/hooks/inject-digest.ps1`.
 
 ### E2. Helpers on the local feed — M.HELP-T29 — MS-53
 #### F2.1 Library package — M.HELP-T30 — MS-53
@@ -56,6 +64,9 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 #### F2.2 ascii-align tool — M.HELP-T32 — MS-53
 - **M.HELP-T33** — MS-53. As an author, `dotnet tool install --global --add-source C:\LocalNuGet` installs
   `ascii-align`, and `docs/overview.md` says how.
+#### Membrane: Local feed consumption — M.HELP-T42 — MS-53
+- As a consumer, both MindAttic.Helpers 1.0.0 and ascii-align land on `C:\LocalNuGet` and restore/install from that
+  feed only, proving E2 end to end. Requires M.HELP-T30, M.HELP-T32.
 
 ## 5. Non-functional requirements
 - .NET 10, BCL only; deterministic output for the same input on every machine.
@@ -72,3 +83,4 @@ Platform concerns it uses (`docs/ECOSYSTEM.md`): none; it depends on no other Mi
 |---|---|---|
 | 2026-11-30 | Specification written from the BIBLE, charter, overview, code and ticket history; 1.0 is the finished library | MAT-T397 |
 | 2026-11-30 | MAT-T462 single-source pass: 1 renamed, 0 buckets, 0 requires added, 0 platform re-points | MAT-T465 |
+| 2026-12-01 | Build-up comb (repo 12 of BUILD_ORDER.md): F1.3 Repo tooling filed as built (M.HELP-T43 to T45; `PiHelper.cs`/`AbstractArtGenerator.cs` and their tests assigned to their already-seated stories M.HELP-T39/T40); E2's membrane M.HELP-T42 taken from `tickets gaps` | MAT-T484 |
