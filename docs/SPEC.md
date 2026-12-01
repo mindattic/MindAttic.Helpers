@@ -71,4 +71,4 @@ Platform concerns it uses (`docs/ECOSYSTEM.md`): none; it depends on no other Mi
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from the BIBLE, charter, overview, code and ticket history; 1.0 is the finished library | MAT-T397 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed, 0 buckets, 0 requires added, 0 platform re-points | MAT-T465 |
+| 2026-11-30 | MAT-T462 single-source pass: 1 renamed, 0 buckets, 0 requires added, 0 platform re-points | MAT-T465 |
