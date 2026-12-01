@@ -127,10 +127,10 @@ Helper: [`PiHelper`](BIBLE.md#M.HELP-§4).
 | M.HELP-T27 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | M.HELP-T28 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt with no concrete defect |
 | M.HELP-T29 | 2026-11-27 | feature | open | The helpers library and its ascii-align tool are consumable from the local feed | — |
-| M.HELP-T30 | 2026-11-27 | feature | open | MindAttic.Helpers 1.0.0 on C:\LocalNuGet | — |
-| M.HELP-T31 | 2026-11-27 | chore | open | Pack MindAttic.Helpers 1.0.0 (library, with XML docs) to C:\LocalNuGet; it is not on the feed today | — |
-| M.HELP-T32 | 2026-11-27 | feature | open | The ascii-align dotnet tool installs from the local feed | — |
-| M.HELP-T33 | 2026-11-27 | chore | open | Pack MindAttic.Helpers.Ascii.Tool to C:\LocalNuGet and document in docs/overview.md how to install it with dotnet tool install --global --add-source C:\LocalNuGet | — |
+| M.HELP-T30 | 2026-11-27 | feature | closed | MindAttic.Helpers 1.0.0 on C:\LocalNuGet | children done |
+| M.HELP-T31 | 2026-11-27 | chore | closed | Pack MindAttic.Helpers 1.0.0 (library, with XML docs) to C:\LocalNuGet; it is not on the feed today | packed: MindAttic.Helpers.1.0.0.nupkg (C:\LocalNuGet), verified XML docs present (lib/net10.0/MindAttic.Helpers.xml inside nupkg) + scratch console-app restore/build succeeded |
+| M.HELP-T32 | 2026-11-27 | feature | closed | The ascii-align dotnet tool installs from the local feed | children done |
+| M.HELP-T33 | 2026-11-27 | chore | closed | Pack MindAttic.Helpers.Ascii.Tool to C:\LocalNuGet and document in docs/overview.md how to install it with dotnet tool install --global --add-source C:\LocalNuGet | 7ddcb27 |
 | M.HELP-T34 | 2026-11-27 | feature | wont-do | MS-53 check #2 (exists) fails: MindAttic.Helpers.1.0.0.nupkg in C:\LocalNuGet | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
 | M.HELP-T35 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 51e8162 |
 | M.HELP-T36 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
